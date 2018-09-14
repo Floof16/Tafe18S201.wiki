@@ -1,4 +1,4 @@
-    {| 
+    {| border=1
     | Member
     | Project
     | Responsibilities 
