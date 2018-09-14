@@ -1,1 +1,2 @@
-feat_PersonalInfo: a page where the user can enter their Personal Information such as name, date of birth, phone number etc in the personalInfo page, that information can then be stored in the SQLite database it is then accessable to the user to update or delete. 
+## # feat_PersonalInfo:
+a page where the user can enter their Personal Information such as name, date of birth, phone number etc in the personalInfo page, that information can then be stored in the SQLite database it is then accessable to the user to update or delete. 
